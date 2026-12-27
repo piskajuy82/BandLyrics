@@ -54,4 +54,4 @@ When reporting a problem, include both app versions, band model and firmware, Mi
 
 ## Author / Автор
 
-[piskajuy82](https://github.com/piskajuy82)
+Автор проекта BandLyrics / Project author — [@piskajuy82](https://github.com/piskajuy82).
